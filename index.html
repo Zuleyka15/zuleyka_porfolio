@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>&lt;ley/&gt; | Zuleyka Lumindas</title>
+  <meta name="description" content="Portfolio of Zuleyka Lumindas, first-year BSIT student. Web development and IT student projects.">
+
+  <!-- Favicon: "l/" monogram -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071B50'/%3E%3Ctext x='14' y='46' font-family='monospace' font-size='40' font-weight='700' fill='%23F2F6FF'%3El%3C/text%3E%3Ctext x='33' y='46' font-family='monospace' font-size='40' font-weight='700' fill='%234A86FF'%3E/%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts: Inter (primary) + JetBrains Mono (secondary) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="ley home">
+        <span class="logo-bracket">&lt;</span>ley<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-content">
+          <h1>
+            <span class="h1-light">Zuleyka</span>
+            <span class="h1-accent">Lumindas.</span>
+          </h1>
+          <p class="hero-label">BSIT Student / Aspiring Web Developer</p>
+          <a href="#projects" class="btn">View Projects</a>
+        </div>
+
+        <svg class="hero-hex" viewBox="80 100 440 420" aria-hidden="true">
+          <defs>
+            <polygon id="hex" points="48,0 24,41.6 -24,41.6 -48,0 -24,-41.6 24,-41.6"/>
+          </defs>
+
+          <use href="#hex" class="hex faint" x="150" y="440"/>
+          <use href="#hex" class="hex" x="300" y="186"/>
+          <use href="#hex" class="hex" x="219" y="233"/>
+          <use href="#hex" class="hex" x="381" y="233"/>
+          <use href="#hex" class="hex" x="462" y="280"/>
+          <use href="#hex" class="hex" x="219" y="327"/>
+          <use href="#hex" class="hex" x="300" y="373"/>
+          <use href="#hex" class="hex lit" x="300" y="280"/>
+          <use href="#hex" class="hex lit" x="381" y="327"/>
+          <use href="#hex" class="hex" x="381" y="420"/>
+
+          <use href="#hex" class="hex solid" transform="translate(457 157) scale(.36)"/>
+          <use href="#hex" class="hex solid" transform="translate(148 355) scale(.36)"/>
+          <use href="#hex" class="hex solid" transform="translate(463 397) scale(.36)"/>
+          <use href="#hex" class="hex solid" transform="translate(219 423) scale(.36)"/>
+        </svg>
+
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section band">
+      <div class="container">
+        <h2>About Me</h2>
+        <p class="about-text">
+          I am Zuleyka Lumindas, a first-year BSIT student who enjoys turning ideas into
+          functional websites and programs. This portfolio tells my story, showcases my
+          skills and school projects, and allows visitors to connect with me.
+        </p>
+        <ul class="tags" aria-label="Focus areas">
+          <li class="tag">Web Development</li>
+          <li class="tag">IT Student Projects</li>
+          <li class="tag">BSIT-1B</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>My Skills</h2>
+
+        <!-- Technical Skills -->
+        <h3 class="skills-group">Technical Skills</h3>
+        <div class="skills-grid">
+
+          <article class="card skill-card">
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/>
+            </svg>
+            <h4>Web Development</h4>
+            <p>Creating website structures and layouts using HTML and CSS.</p>
+            <ul class="tags">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">Web Layout</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 3c-2.2 0-3 1-3 3v3c0 1.7-.8 3-2 3 1.2 0 2 1.3 2 3v3c0 2 .8 3 3 3"/>
+              <path d="M16 3c2.2 0 3 1 3 3v3c0 1.7.8 3 2 3-1.2 0-2 1.3-2 3v3c0 2-.8 3-3 3"/>
+            </svg>
+            <h4>Programming</h4>
+            <p>Learning C programming, logical thinking, and debugging.</p>
+            <ul class="tags">
+              <li class="tag">C</li>
+              <li class="tag">Logic</li>
+              <li class="tag">Debugging</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3l9 9-9 9-9-9z"/>
+            </svg>
+            <h4>UI/UX Design</h4>
+            <p>Designing attractive, accessible, and user-friendly interfaces.</p>
+            <ul class="tags">
+              <li class="tag">UI Design</li>
+              <li class="tag">UX Basics</li>
+              <li class="tag">Layout</li>
+            </ul>
+          </article>
+
+        </div>
+
+        <!-- Personal Skills -->
+        <h3 class="skills-group">Personal Skills</h3>
+        <div class="skills-grid">
+
+          <article class="card skill-card">
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.2A8 8 0 1 1 21 12z"/>
+              <path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/>
+            </svg>
+            <h4>Communication</h4>
+            <p>Expressing ideas clearly and listening to others.</p>
+          </article>
+
+          <article class="card skill-card">
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 20l6-11 4 7 3-4 5 8z"/>
+            </svg>
+            <h4>Hiking</h4>
+            <p>Exploring nature and building perseverance.</p>
+          </article>
+
+          <article class="card skill-card">
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 3v6a3 3 0 0 0 6 0V3M8 3v18"/>
+              <path d="M17 21V3c-2.5 1.2-3.5 4-3.5 7 0 2 1 3.5 3.5 4"/>
+            </svg>
+            <h4>Cooking</h4>
+            <p>Preparing food and exploring different recipes.</p>
+          </article>
+
+          <article class="card skill-card">
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="9" y="3" width="6" height="11" rx="3"/>
+              <path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>
+            </svg>
+            <h4>Singing</h4>
+            <p>Expressing creativity through music.</p>
+          </article>
+
+          <article class="card skill-card">
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="9" cy="8" r="3"/>
+              <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/>
+              <circle cx="17" cy="9" r="2.5"/>
+              <path d="M17 14c2.5 0 4.5 2 4.5 5"/>
+            </svg>
+            <h4>Teamwork</h4>
+            <p>Working well with others to achieve shared goals.</p>
+          </article>
+
+          <article class="card skill-card">
+            <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 18h6M10 21h4"/>
+              <path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>
+            </svg>
+            <h4>Problem-Solving</h4>
+            <p>Finding practical solutions to challenges.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <<!-- ========== PROJECTS ========== -->
+<section id="projects" class="section">
+  <div class="container">
+    <h2>My Projects</h2>
+    <p class="section-intro">Browse my school projects and get a clear idea of what I can do.</p>
+
+    <div class="project-grid">
+
+      <article class="card project-card">
+        <a href="#cert-css" class="card-link">
+          <div class="thumb">
+            <img src="assets/css.jpg" alt="CSS Essentials certificate">
+            <span class="view-label">View certificate</span>
+          </div>
+          <div class="card-body">
+            <h3>CSS Essentials</h3>
+            <p>Issued by: CISCO Networking Academy</p>
+            <p>Date: October 24, 2026</p>
+            <p>Hours: 7h</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="card project-card">
+        <a href="#cert-html" class="card-link">
+          <div class="thumb">
+            <img src="assets/html.jpg" alt="HTML Essentials certificate">
+            <span class="view-label">View certificate</span>
+          </div>
+          <div class="card-body">
+            <h3>HTML Essentials</h3>
+            <p>Issued by: CISCO Networking Academy</p>
+            <p>Date: October 24, 2026</p>
+            <p>Hours: 7h</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="card project-card">
+        <a href="#cert-ai" class="card-link">
+          <div class="thumb">
+            <img src="assets/Core_Generative_AI_Skills.jpg" alt="Core Generative AI Skills certificate">
+            <span class="view-label">View certificate</span>
+          </div>
+          <div class="card-body">
+            <h3>Core Generative AI Skills</h3>
+            <p>Issued by: DICT-ITCU DTC Initiative</p>
+            <p>Date: October 22, 2026</p>
+            <p>Hours: 30h</p>
+          </div>
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== CERTIFICATE VIEWER (click sa project) ========== -->
+<div id="cert-css" class="lightbox" role="dialog" aria-label="CSS Essentials certificate">
+  <a href="#projects" class="lightbox-backdrop" aria-label="Close"></a>
+  <figure>
+    <img src="assets/css.jpg" alt="CSS Essentials certificate">
+    <figcaption>
+      <strong>CSS Essentials</strong>
+      <span>CISCO Networking Academy &bull; October 24, 2026 &bull; 7h</span>
+    </figcaption>
+  </figure>
+  <a href="#projects" class="lightbox-close" aria-label="Close">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </a>
+</div>
+
+<div id="cert-html" class="lightbox" role="dialog" aria-label="HTML Essentials certificate">
+  <a href="#projects" class="lightbox-backdrop" aria-label="Close"></a>
+  <figure>
+    <img src="assets/html.jpg" alt="HTML Essentials certificate">
+    <figcaption>
+      <strong>HTML Essentials</strong>
+      <span>CISCO Networking Academy &bull; October 24, 2026 &bull; 7h</span>
+    </figcaption>
+  </figure>
+  <a href="#projects" class="lightbox-close" aria-label="Close">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </a>
+</div>
+
+<div id="cert-ai" class="lightbox" role="dialog" aria-label="Core Generative AI Skills certificate">
+  <a href="#projects" class="lightbox-backdrop" aria-label="Close"></a>
+  <figure>
+    <img src="assets/Core_Generative_AI_Skills.jpg" alt="Core Generative AI Skills certificate">
+    <figcaption>
+      <strong>Core Generative AI Skills</strong>
+      <span>DICT-ITCU DTC Initiative &bull; October 22, 2026 &bull; 30h</span>
+    </figcaption>
+  </figure>
+  <a href="#projects" class="lightbox-close" aria-label="Close">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </a>
+</div>
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section band">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <p class="section-intro">Get to know me better and reach out to me without any hassle.</p>
+
+        <ul class="icon-row">
+
+          <!-- Contact: ilisi ang number -->
+          <li>
+            <a href="tel:+639651973730" class="icon-btn" aria-label="Contact">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="3"/>
+                <circle cx="9" cy="11" r="2.2"/>
+                <path d="M5.5 17c.6-2 2-3 3.5-3s2.9 1 3.5 3"/>
+                <path d="M14 10h4M14 14h4"/>
+              </svg>
+            </a>
+          </li>
+
+          <!-- Email: ilisi ang address -->
+          <li>
+            <a href="mailto:youremail@gmail.com" class="icon-btn" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="3"/>
+                <path d="m3.5 7.5 8.5 6 8.5-6"/>
+              </svg>
+            </a>
+          </li>
+
+          <!-- Facebook -->
+          <li>
+            <a href="https://www.facebook.com/zuleyka.lumindas.7" class="icon-btn" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <path d="M14.5 8.5h-1a2 2 0 0 0-2 2V21"/>
+                <path d="M8.5 13h6"/>
+              </svg>
+            </a>
+          </li>
+
+          <!-- Instagram -->
+          <li>
+            <a href="https://www.instagram.com/leycah_/" class="icon-btn" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/>
+              </svg>
+            </a>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo" aria-label="ley home">
+        <span class="logo-bracket">&lt;</span>ley<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
+      </a>
+      <p>&copy; 2026 Zuleyka Lumindas &bull; BSIT-1B</p>
+    </div>
+  </footer>
+
+</body>
+</html>
