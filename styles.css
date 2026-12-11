@@ -1,10 +1,4 @@
-/* =========================================================
-   <ley/> Portfolio  |  Zuleyka Lumindas  |  BSIT-1B
-   Follows the Portfolio Design Book:
-   bold glossy dark-blue mode, one sapphire-blue accent.
-   ========================================================= */
 
-/* ---------- 02 COLOR PALETTE ---------- */
 :root {
   --primary:    #1649B8;  /* Glossy Royal Blue: nav bar, header, main branding */
   --secondary:  #071B50;  /* Midnight Navy: cards, section bands, footer */
@@ -27,7 +21,7 @@
   --font-mono: "JetBrains Mono", ui-monospace, "Courier New", monospace;
 }
 
-/* ---------- Reset / base ---------- */
+
 *, *::before, *::after { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; scroll-padding-top: 100px; }
@@ -56,13 +50,13 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
-/* ---------- Typography (design book table) ---------- */
+
 h1 { font-size: 44px; font-weight: 700; line-height: 1.15; margin: 0 0 16px; }
 h2 { font-size: 30px; font-weight: 700; line-height: 1.25; margin: 0 0 12px; }
 h3 { font-size: 20px; font-weight: 600; line-height: 1.3;  margin: 0 0 12px; }
 p  { margin: 0 0 16px; }
 
-/* Button / label: JetBrains Mono, 14px, Medium (500), 1.2 */
+
 .btn,
 .text-link,
 .tag,
@@ -75,7 +69,7 @@ p  { margin: 0 0 16px; }
 }
 
 .section-intro { color: var(--muted); max-width: 60ch; margin-bottom: 32px; }
-/* ---------- About Me: Centered title and description ---------- */
+
 #about .container {
   text-align: center;
 }
@@ -91,7 +85,7 @@ p  { margin: 0 0 16px; }
 }
 
 
-/* ---------- 04 Logo / wordmark <ley/> ---------- */
+
 .logo {
   font-family: var(--font-mono);
   font-weight: 700;
@@ -102,7 +96,6 @@ p  { margin: 0 0 16px; }
 .logo-bracket { color: var(--muted); }   /* muted gray brackets */
 .logo-slash   { color: var(--accent); }  /* signature sapphire slash */
 
-/* ---------- Header / Nav (pill, Primary blue) ---------- */
 .site-header {
   position: fixed;
   top: 0;
@@ -141,7 +134,7 @@ p  { margin: 0 0 16px; }
   box-shadow: var(--glow);
 }
 
-/* ---------- Cards: glossy finish ---------- */
+
 .card {
   background: linear-gradient(180deg, var(--gloss-top), var(--gloss-bot));
   border: 1px solid var(--border);
@@ -151,7 +144,7 @@ p  { margin: 0 0 16px; }
 }
 .card:hover { box-shadow: var(--glow); }
 
-/* ---------- Buttons ---------- */
+
 .btn {
   display: inline-block;
   padding: 16px 28px;
@@ -170,7 +163,7 @@ p  { margin: 0 0 16px; }
 }
 .text-link:hover { text-shadow: 0 0 15px var(--accent); }
 
-/* ---------- Hero (mood board #3 + #4) ---------- */
+
 .hero {
   position: relative;
   overflow: hidden;
@@ -185,7 +178,7 @@ p  { margin: 0 0 16px; }
   border-bottom: 1px solid var(--border);
 }
 
-/* dotted grid like the circuit banner */
+
 .hero::before {
   content: "";
   position: absolute;
@@ -235,14 +228,13 @@ p  { margin: 0 0 16px; }
   margin-bottom: 36px;
 }
 
-/* pill button sa hero (sama sa mood board); glow sa hover ra */
 .hero .btn {
   border-radius: 999px;
   padding: 18px 40px;
   letter-spacing: 0.15em;
 }
 
-/* ---------- Honeycomb ---------- */
+
 .hero-hex {
   width: 100%;
   max-width: 560px;
@@ -262,11 +254,9 @@ p  { margin: 0 0 16px; }
 .hex.faint { opacity: 0.3; }
 .hex.solid { fill: #2F5FD0; stroke: none; }
 
-/* ---------- Sections ---------- */
 .section { padding: 72px 0; }
 .band    { background: var(--secondary); border-block: 1px solid var(--border); }
 
-/* ---------- Tags: outlined blue ---------- */
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
 
 .tag {
@@ -276,7 +266,6 @@ p  { margin: 0 0 16px; }
   border-radius: var(--radius-button);
 }
 
-/* ---------- Skills ---------- */
 #skills { border-bottom: 1px solid var(--border); }
 #skills .container { text-align: center; }
 
@@ -332,7 +321,7 @@ p  { margin: 0 0 16px; }
 }
 
 .skill-card .tags {
-  margin-top: auto;                  /* tags naa sa ubos sa card */
+  margin-top: auto;                  
   padding-top: 16px;
 }
 
@@ -341,7 +330,7 @@ p  { margin: 0 0 16px; }
   padding: 4px 10px;
 }
 
-/* ---------- Projects (gamay nga cards) ---------- */
+
 #projects .container { text-align: center; }
 #projects .section-intro { margin-inline: auto; }
 
@@ -402,7 +391,7 @@ p  { margin: 0 0 16px; }
 }
 .card-body p:last-child { margin-bottom: 0; }
 
-/* ---------- Project card: clickable + hover ---------- */
+
 .card-link {
   display: flex;
   flex-direction: column;
@@ -485,10 +474,10 @@ p  { margin: 0 0 16px; }
 
 .lightbox img {
   max-width: 100%;
-  max-height: 85vh;                  /* dako inig click */
+  max-height: 85vh;                 
   width: auto;
   margin-inline: auto;
-  object-fit: contain;               /* tibuok ang picture, dili ma-crop */
+  object-fit: contain;              
   border: 1px solid var(--border);
   border-radius: var(--radius-card);
   box-shadow: var(--glow);
@@ -538,7 +527,7 @@ p  { margin: 0 0 16px; }
   box-shadow: var(--glow);
 }
 
-/* ---------- Contact (icon tiles, centered) ---------- */
+
 #contact .container { text-align: center; }
 #contact .section-intro { margin-inline: auto; }
 
@@ -556,8 +545,8 @@ p  { margin: 0 0 16px; }
   height: 72px;
   background: var(--background);
   border: 1px solid var(--border);
-  border-radius: 20px;                /* rounded square */
-  color: var(--text);                 /* Ice White */
+  border-radius: 20px;               
+  color: var(--text);                
   transition: background 0.25s, color 0.25s, border-radius 0.25s, box-shadow 0.25s;
 }
 
@@ -566,12 +555,12 @@ p  { margin: 0 0 16px; }
   height: 32px;
   fill: none;
   stroke: currentColor;
-  stroke-width: 2;                    /* consistent 2 px stroke */
+  stroke-width: 2;                    
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
-/* hover: circle, filled Sapphire Blue + glow */
+
 .icon-btn:hover,
 .icon-btn:focus-visible {
   background: var(--accent);
@@ -581,7 +570,7 @@ p  { margin: 0 0 16px; }
   box-shadow: var(--glow);
 }
 
-/* ---------- Footer ---------- */
+
 .site-footer {
   background: var(--secondary);
   border-top: 1px solid var(--border);
@@ -597,7 +586,7 @@ p  { margin: 0 0 16px; }
 }
 .footer-inner p { margin: 0; color: var(--muted); font-size: 14px; }
 
-/* ---------- Responsive ---------- */
+
 @media (max-width: 980px) {
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
 }
